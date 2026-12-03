@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "sticks",
+  "key": {
+    "#": {
+      "subtracted": {
+        "tag": "naturananianjinxiu:nether_planks"
+      },
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "type": "forge:difference"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "item": "minecraft:stick",
+    "count": 4
+  },
+  "show_notification": true
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "naturananianjinxiu:block/ghostwood_planks_slab"
+    },
+    "type=double": {
+      "model": "naturananianjinxiu:block/ghostwood_planks"
+    },
+    "type=top": {
+      "model": "naturananianjinxiu:block/ghostwood_planks_slab_top"
+    }
+  }
+}

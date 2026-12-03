@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "naturananianjinxiu:block/topiary_grass_slab"
+    },
+    "type=double": {
+      "model": "naturananianjinxiu:block/topiary_grass"
+    },
+    "type=top": {
+      "model": "naturananianjinxiu:block/topiary_grass_slab_top"
+    }
+  }
+}

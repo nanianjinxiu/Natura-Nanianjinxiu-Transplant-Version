@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:nether_planks",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "tag": "naturananianjinxiu:fusewood_logs"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:fusewood_planks",
+    "count": 4
+  }
+}

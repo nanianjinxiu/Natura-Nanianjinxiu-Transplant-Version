@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "naturananianjinxiu:block/saguaro_baby"
+    },
+    "age=1": {
+      "model": "naturananianjinxiu:block/saguaro_baby"
+    }
+  }
+}

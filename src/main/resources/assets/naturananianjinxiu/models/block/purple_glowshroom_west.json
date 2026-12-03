@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/cube",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_inside",
+    "down": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_inside",
+    "up": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_skin",
+    "north": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_inside",
+    "east": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_inside",
+    "south": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_inside",
+    "west": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_skin"
+  }
+}

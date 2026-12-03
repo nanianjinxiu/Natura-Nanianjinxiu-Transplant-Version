@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:bluegrass"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:bluegrass_stairs",
+    "count": 4
+  },
+  "category": "building"
+}

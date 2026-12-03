@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:wild_barley",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "overworld"
+    }
+  ]
+}

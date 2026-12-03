@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "naturananianjinxiu:block/hopseed_log",
+    "side": "naturananianjinxiu:block/hopseed_log"
+  }
+}

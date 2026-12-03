@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "naturananianjinxiu:block/saguaro_fruit"
+    },
+    "facing=west": {
+      "model": "naturananianjinxiu:block/saguaro_fruit",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "naturananianjinxiu:block/saguaro_fruit",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "naturananianjinxiu:block/saguaro_fruit",
+      "y": 270
+    }
+  }
+}

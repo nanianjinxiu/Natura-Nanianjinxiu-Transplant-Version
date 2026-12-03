@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:mycelium",
+    "minecraft:netherrack",
+    "minecraft:soul_sand",
+    "naturananianjinxiu:tainted_soil",
+    "naturananianjinxiu:tainted_farmland_dry",
+    "naturananianjinxiu:tainted_farmland_heated"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:wooden_slabs",
+    "naturananianjinxiu:topiary_grass_slab",
+    "naturananianjinxiu:bluegrass_slab",
+    "naturananianjinxiu:autumnal_grass_slab"
+  ]
+}

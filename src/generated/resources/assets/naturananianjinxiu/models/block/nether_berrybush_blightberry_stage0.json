@@ -1,0 +1,7 @@
+{
+  "parent": "naturananianjinxiu:block/natura_bush_small",
+  "textures": {
+    "all": "naturananianjinxiu:block/berrybush/nether/blightberry",
+    "particle": "naturananianjinxiu:block/berrybush/nether/blightberry"
+  }
+}

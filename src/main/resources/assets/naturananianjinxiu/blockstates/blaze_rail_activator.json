@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "powered=false,shape=north_south": {
+      "model": "naturananianjinxiu:block/blaze_rail_activator_rail_flat"
+    },
+    "powered=false,shape=east_west": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_activator_rail_flat"
+    },
+    "powered=false,shape=ascending_east": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_activator_rail_raised_ne"
+    },
+    "powered=false,shape=ascending_west": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_activator_rail_raised_sw"
+    },
+    "powered=false,shape=ascending_north": {
+      "model": "naturananianjinxiu:block/blaze_rail_activator_rail_raised_ne"
+    },
+    "powered=false,shape=ascending_south": {
+      "model": "naturananianjinxiu:block/blaze_rail_activator_rail_raised_sw"
+    },
+    "powered=true,shape=north_south": {
+      "model": "naturananianjinxiu:block/blaze_rail_activator_powered_rail_flat"
+    },
+    "powered=true,shape=east_west": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_activator_powered_rail_flat"
+    },
+    "powered=true,shape=ascending_east": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_activator_powered_rail_raised_ne"
+    },
+    "powered=true,shape=ascending_west": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_activator_powered_rail_raised_sw"
+    },
+    "powered=true,shape=ascending_north": {
+      "model": "naturananianjinxiu:block/blaze_rail_activator_powered_rail_raised_ne"
+    },
+    "powered=true,shape=ascending_south": {
+      "model": "naturananianjinxiu:block/blaze_rail_activator_powered_rail_raised_sw"
+    }
+  }
+}

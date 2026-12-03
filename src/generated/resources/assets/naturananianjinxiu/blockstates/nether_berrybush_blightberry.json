@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "naturananianjinxiu:block/nether_berrybush_blightberry_stage0"
+    },
+    "age=1": {
+      "model": "naturananianjinxiu:block/nether_berrybush_blightberry_stage1"
+    },
+    "age=2": {
+      "model": "naturananianjinxiu:block/nether_berrybush_blightberry_stage2"
+    },
+    "age=3": {
+      "model": "naturananianjinxiu:block/nether_berrybush_blightberry_stage3"
+    }
+  }
+}

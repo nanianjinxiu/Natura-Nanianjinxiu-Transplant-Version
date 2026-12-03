@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "naturananianjinxiu:cotton_seed_bag"
+    }
+  ],
+  "result": {
+    "item": "naturananianjinxiu:cotton_seeds",
+    "count": 9
+  },
+  "category": "misc"
+}

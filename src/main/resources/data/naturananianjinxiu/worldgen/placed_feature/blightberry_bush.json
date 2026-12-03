@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:blightberry_bush",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "nether"
+    }
+  ]
+}

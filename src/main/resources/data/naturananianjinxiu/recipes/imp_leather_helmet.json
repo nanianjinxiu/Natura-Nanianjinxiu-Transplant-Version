@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:imp_leather"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:imp_armor_helmet",
+    "nbt": "{Enchantments:[{id:\"minecraft:protection\",lvl:1s},{id:\"minecraft:fire_protection\",lvl:1s}]}"
+  },
+  "category": "equipment"
+}

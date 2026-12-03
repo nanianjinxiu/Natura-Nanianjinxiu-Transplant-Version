@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "naturananianjinxiu:block/nether_pressure_plate_up"
+    },
+    "powered=true": {
+      "model": "naturananianjinxiu:block/nether_pressure_plate_down"
+    }
+  }
+}

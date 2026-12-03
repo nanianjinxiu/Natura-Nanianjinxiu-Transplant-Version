@@ -1,0 +1,16 @@
+{
+  "type": "naturananianjinxiu:berry_patch",
+  "config": {
+    "state": {
+      "Name": "naturananianjinxiu:overworld_berrybush_blueberry"
+    },
+    "nether": false,
+    "rarity": 34,
+    "min_y": 64,
+    "height_range": 64,
+    "min_rain": 0.3,
+    "max_rain": 0.81,
+    "min_temperature": 0.3,
+    "max_temperature": 0.8
+  }
+}

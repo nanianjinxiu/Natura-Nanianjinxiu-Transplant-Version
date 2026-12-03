@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:sulfur_cloud"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:sulfur_powder"
+  },
+  "category": "misc"
+}

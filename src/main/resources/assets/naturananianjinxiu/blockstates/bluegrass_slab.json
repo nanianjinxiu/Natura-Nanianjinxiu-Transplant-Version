@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "naturananianjinxiu:block/bluegrass_slab"
+    },
+    "type=top": {
+      "model": "naturananianjinxiu:block/bluegrass_slab_top"
+    },
+    "type=double": {
+      "model": "naturananianjinxiu:block/bluegrass"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:crops/potato"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:potatoes_seed_bag"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "naturananianjinxiu:natura_cloud",
+  "config": {
+    "kind": "sulfur",
+    "rarity": 8,
+    "min_y": 40,
+    "height_range": 78,
+    "attempts": 1
+  }
+}

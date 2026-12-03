@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "naturananianjinxiu:item/wheat_seed_bag"
+  },
+  "parent": "minecraft:item/generated"
+}

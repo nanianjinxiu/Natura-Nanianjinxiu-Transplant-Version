@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:imp_leather"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:imp_armor_boots",
+    "nbt": "{Enchantments:[{id:\"minecraft:feather_falling\",lvl:1s},{id:\"minecraft:fire_protection\",lvl:1s}]}"
+  },
+  "category": "equipment"
+}

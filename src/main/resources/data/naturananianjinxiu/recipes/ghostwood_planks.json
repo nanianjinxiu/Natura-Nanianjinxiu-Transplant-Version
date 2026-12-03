@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:nether_planks",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "tag": "naturananianjinxiu:ghostwood_logs"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:ghostwood_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "naturananianjinxiu:heat_sand",
+    "naturananianjinxiu:tainted_soil",
+    "naturananianjinxiu:tainted_farmland_dry",
+    "naturananianjinxiu:tainted_farmland_heated",
+    "naturananianjinxiu:topiary_grass",
+    "naturananianjinxiu:topiary_grass_slab",
+    "naturananianjinxiu:topiary_grass_stairs",
+    "naturananianjinxiu:bluegrass",
+    "naturananianjinxiu:bluegrass_slab",
+    "naturananianjinxiu:bluegrass_stairs",
+    "naturananianjinxiu:autumnal_grass",
+    "naturananianjinxiu:autumnal_grass_slab",
+    "naturananianjinxiu:autumnal_grass_stairs"
+  ]
+}

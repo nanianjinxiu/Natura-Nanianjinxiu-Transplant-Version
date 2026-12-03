@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stick",
+    "naturananianjinxiu:ghostwood_stick",
+    "naturananianjinxiu:darkwood_stick",
+    "naturananianjinxiu:fusewood_stick",
+    "naturananianjinxiu:bloodwood_stick"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:wood",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "naturananianjinxiu:tiger_log"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:tiger_wood",
+    "count": 3
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_forest",
+  "features": [
+    "naturananianjinxiu:maple_tree"
+  ],
+  "step": "vegetal_decoration"
+}

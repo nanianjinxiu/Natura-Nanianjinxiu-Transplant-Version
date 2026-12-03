@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "naturananianjinxiu:block/silverbell_planks_slab"
+    },
+    "type=double": {
+      "model": "naturananianjinxiu:block/silverbell_planks"
+    },
+    "type=top": {
+      "model": "naturananianjinxiu:block/silverbell_planks_slab_top"
+    }
+  }
+}

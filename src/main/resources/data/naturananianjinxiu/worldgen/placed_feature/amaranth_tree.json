@@ -1,0 +1,19 @@
+{
+  "feature": "naturananianjinxiu:amaranth_tree",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "overworld"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

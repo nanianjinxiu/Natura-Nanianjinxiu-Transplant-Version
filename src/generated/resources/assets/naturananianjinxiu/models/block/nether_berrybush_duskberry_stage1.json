@@ -1,0 +1,7 @@
+{
+  "parent": "naturananianjinxiu:block/natura_bush_medium",
+  "textures": {
+    "all": "naturananianjinxiu:block/berrybush/nether/duskberry",
+    "particle": "naturananianjinxiu:block/berrybush/nether/duskberry"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "naturananianjinxiu:block/fusewood_planks_slab"
+    },
+    "type=double": {
+      "model": "naturananianjinxiu:block/fusewood_planks"
+    },
+    "type=top": {
+      "model": "naturananianjinxiu:block/fusewood_planks_slab_top"
+    }
+  }
+}

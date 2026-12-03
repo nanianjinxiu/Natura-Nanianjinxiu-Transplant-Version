@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:wooden_stairs",
+    "naturananianjinxiu:topiary_grass_stairs",
+    "naturananianjinxiu:bluegrass_stairs",
+    "naturananianjinxiu:autumnal_grass_stairs"
+  ]
+}

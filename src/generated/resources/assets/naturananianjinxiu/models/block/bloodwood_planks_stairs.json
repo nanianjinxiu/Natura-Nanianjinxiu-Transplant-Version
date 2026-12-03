@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/bloodwood_planks",
+    "side": "naturananianjinxiu:block/bloodwood_planks",
+    "top": "naturananianjinxiu:block/bloodwood_planks"
+  }
+}

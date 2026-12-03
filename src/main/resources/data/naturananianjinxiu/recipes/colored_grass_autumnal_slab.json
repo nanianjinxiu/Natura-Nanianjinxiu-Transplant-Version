@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:autumnal_grass"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:autumnal_grass_slab",
+    "count": 6
+  },
+  "category": "building"
+}

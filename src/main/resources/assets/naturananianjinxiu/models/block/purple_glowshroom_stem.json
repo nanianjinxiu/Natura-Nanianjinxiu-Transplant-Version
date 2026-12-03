@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "side": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_stem",
+    "end": "naturananianjinxiu:block/glowshroom/purple/purple_glowshroom_inside"
+  }
+}

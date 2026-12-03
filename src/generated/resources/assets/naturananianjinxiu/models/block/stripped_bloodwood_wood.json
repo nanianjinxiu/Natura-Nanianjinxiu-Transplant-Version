@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "naturananianjinxiu:block/stripped_bloodwood_log",
+    "side": "naturananianjinxiu:block/stripped_bloodwood_log"
+  }
+}

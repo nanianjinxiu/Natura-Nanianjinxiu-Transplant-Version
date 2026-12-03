@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "A A",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:blaze_rod"
+    },
+    "B": {
+      "tag": "forge:chests/wooden"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:blaze_hopper"
+  }
+}

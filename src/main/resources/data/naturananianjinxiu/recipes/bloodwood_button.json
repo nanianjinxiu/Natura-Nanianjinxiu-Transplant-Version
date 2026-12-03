@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:nether_buttons",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:bloodwood_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:bloodwood_button",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_pressure_plates",
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:willow_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:willow_pressure_plate",
+    "count": 1
+  }
+}

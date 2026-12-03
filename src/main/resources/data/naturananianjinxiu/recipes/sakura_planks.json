@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:overworld_planks",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "tag": "naturananianjinxiu:sakura_logs"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:sakura_planks",
+    "count": 4
+  }
+}

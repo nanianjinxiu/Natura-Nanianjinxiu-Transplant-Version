@@ -1,0 +1,12 @@
+{
+  "type": "naturananianjinxiu:berry_patch",
+  "config": {
+    "state": {
+      "Name": "naturananianjinxiu:nether_berrybush_stingberry"
+    },
+    "nether": true,
+    "rarity": 18,
+    "min_y": 16,
+    "height_range": 100
+  }
+}

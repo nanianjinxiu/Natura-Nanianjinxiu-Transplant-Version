@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:fruits/raspberry",
+    "#forge:fruits/blueberry",
+    "#forge:fruits/blackberry",
+    "#forge:fruits/maloberry",
+    "#forge:fruits/blightberry",
+    "#forge:fruits/duskberry",
+    "#forge:fruits/skyberry",
+    "#forge:fruits/stingberry",
+    "naturananianjinxiu:potash_apple"
+  ]
+}

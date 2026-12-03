@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "naturananianjinxiu:raspberry_bush",
+    "naturananianjinxiu:blueberry_bush",
+    "naturananianjinxiu:blackberry_bush",
+    "naturananianjinxiu:maloberry_bush"
+  ],
+  "step": "vegetal_decoration"
+}

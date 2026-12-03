@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:topiary_grass"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:topiary_grass_slab",
+    "count": 6
+  }
+}

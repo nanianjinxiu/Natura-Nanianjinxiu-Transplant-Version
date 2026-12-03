@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#forge:is_swamp",
+  "features": [
+    "naturananianjinxiu:willow_swamps_tree"
+  ],
+  "step": "vegetal_decoration"
+}

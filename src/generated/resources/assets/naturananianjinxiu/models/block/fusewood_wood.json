@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "naturananianjinxiu:block/fusewood_log",
+    "side": "naturananianjinxiu:block/fusewood_log"
+  }
+}

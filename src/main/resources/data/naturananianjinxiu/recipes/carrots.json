@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "naturananianjinxiu:carrots_seed_bag"
+    }
+  ],
+  "result": {
+    "item": "minecraft:carrot",
+    "count": 9
+  },
+  "category": "misc"
+}

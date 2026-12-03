@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_buttons",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:willow_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:willow_button",
+    "count": 1
+  }
+}

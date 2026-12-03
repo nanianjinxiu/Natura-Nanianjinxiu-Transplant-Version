@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "naturananianjinxiu:barley_seed_bag"
+    }
+  ],
+  "result": {
+    "item": "naturananianjinxiu:barley_seeds",
+    "count": 9
+  },
+  "category": "misc"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/hopper_side",
+  "textures": {
+    "inside": "naturananianjinxiu:block/blaze_hopper_inside",
+    "particle": "naturananianjinxiu:block/blaze_hopper_outside",
+    "side": "naturananianjinxiu:block/blaze_hopper_outside",
+    "top": "naturananianjinxiu:block/blaze_hopper_top"
+  }
+}

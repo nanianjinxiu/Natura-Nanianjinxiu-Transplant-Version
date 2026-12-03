@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "A",
+    "B"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:ghostwood_planks"
+    },
+    "B": {
+      "item": "naturananianjinxiu:ghostwood_stick"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:ghostwood_sword"
+  }
+}

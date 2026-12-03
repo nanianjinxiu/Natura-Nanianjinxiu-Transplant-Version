@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_sticks",
+  "pattern": [
+    "A ",
+    " A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:amaranth_planks"
+    }
+  },
+  "result": {
+    "item": "minecraft:stick",
+    "count": 4
+  }
+}

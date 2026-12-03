@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "item": "naturananianjinxiu:nether_glowshroom_green"
+    },
+    {
+      "item": "naturananianjinxiu:nether_glowshroom_blue"
+    },
+    {
+      "item": "naturananianjinxiu:nether_glowshroom_purple"
+    }
+  ],
+  "result": {
+    "item": "naturananianjinxiu:glowshroom_stew"
+  }
+}

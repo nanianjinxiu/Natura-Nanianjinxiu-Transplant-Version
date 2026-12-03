@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:bluebells_patch",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "overworld"
+    }
+  ]
+}

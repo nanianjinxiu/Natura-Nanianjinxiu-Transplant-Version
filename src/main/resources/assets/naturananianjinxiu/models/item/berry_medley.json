@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "naturananianjinxiu:item/berry_medley"
+  },
+  "parent": "minecraft:item/generated"
+}

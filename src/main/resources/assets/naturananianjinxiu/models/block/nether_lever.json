@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "lever": "naturananianjinxiu:block/lever/nether_lever",
+    "base": "minecraft:block/netherrack",
+    "particle": "minecraft:block/netherrack"
+  },
+  "parent": "minecraft:block/lever"
+}

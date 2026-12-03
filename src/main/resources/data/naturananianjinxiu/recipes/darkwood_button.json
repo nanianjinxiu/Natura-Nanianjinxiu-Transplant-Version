@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:nether_buttons",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:darkwood_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:darkwood_button",
+    "count": 1
+  }
+}

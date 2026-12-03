@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:wood",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "naturananianjinxiu:silverbell_log"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:silverbell_wood",
+    "count": 3
+  }
+}

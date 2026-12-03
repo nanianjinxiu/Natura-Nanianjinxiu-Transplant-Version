@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "naturananianjinxiu:blightberry_bush",
+    "naturananianjinxiu:duskberry_bush",
+    "naturananianjinxiu:skyberry_bush",
+    "naturananianjinxiu:stingberry_bush",
+    "naturananianjinxiu:green_glowshroom_patch",
+    "naturananianjinxiu:purple_glowshroom_patch",
+    "naturananianjinxiu:blue_glowshroom_patch",
+    "naturananianjinxiu:giant_glowshrooms"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "naturananianjinxiu:berry_patch",
+  "config": {
+    "state": {
+      "Name": "naturananianjinxiu:overworld_berrybush_blackberry"
+    },
+    "nether": false,
+    "rarity": 16,
+    "min_y": 64,
+    "height_range": 64
+  }
+}

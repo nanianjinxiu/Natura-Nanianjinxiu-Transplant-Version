@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "wooden_fence_gate",
+  "key": {
+    "#": {
+      "item": "naturananianjinxiu:bloodwood_stick"
+    },
+    "W": {
+      "item": "naturananianjinxiu:bloodwood_planks"
+    }
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "item": "naturananianjinxiu:bloodwood_fence_gate"
+  },
+  "show_notification": true
+}

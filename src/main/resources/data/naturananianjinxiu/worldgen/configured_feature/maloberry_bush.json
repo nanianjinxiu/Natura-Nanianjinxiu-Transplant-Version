@@ -1,0 +1,16 @@
+{
+  "type": "naturananianjinxiu:berry_patch",
+  "config": {
+    "state": {
+      "Name": "naturananianjinxiu:overworld_berrybush_maloberry"
+    },
+    "nether": false,
+    "rarity": 40,
+    "min_y": 64,
+    "height_range": 64,
+    "min_rain": 0,
+    "max_rain": 0.3,
+    "min_temperature": 0,
+    "max_temperature": 5
+  }
+}

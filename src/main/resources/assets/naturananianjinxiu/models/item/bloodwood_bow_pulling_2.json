@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "naturananianjinxiu:item/tools/bloodwood_bow_pulling_2"
+  }
+}

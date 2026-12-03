@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:stripped_wood",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "naturananianjinxiu:stripped_maple_log"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:stripped_maple_wood",
+    "count": 3
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/hopseed_door_bottom",
+    "top": "naturananianjinxiu:block/hopseed_door_top"
+  }
+}

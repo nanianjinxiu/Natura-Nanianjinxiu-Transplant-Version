@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "naturananianjinxiu:block/bloodwood_pressure_plate"
+    },
+    "powered=true": {
+      "model": "naturananianjinxiu:block/bloodwood_pressure_plate_down"
+    }
+  }
+}

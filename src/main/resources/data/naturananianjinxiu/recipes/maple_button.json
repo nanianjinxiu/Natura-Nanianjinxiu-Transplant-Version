@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_buttons",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:maple_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:maple_button",
+    "count": 1
+  }
+}

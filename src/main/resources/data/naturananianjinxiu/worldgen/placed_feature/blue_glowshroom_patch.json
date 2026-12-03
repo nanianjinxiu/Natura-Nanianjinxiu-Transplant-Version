@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:blue_glowshroom_patch",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "nether"
+    }
+  ]
+}

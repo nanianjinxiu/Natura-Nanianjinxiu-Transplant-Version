@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "naturananianjinxiu:block/saguaro/saguaro_bottom",
+    "up": "naturananianjinxiu:block/saguaro/saguaro_top",
+    "north": "naturananianjinxiu:block/saguaro/saguaro_side",
+    "south": "naturananianjinxiu:block/saguaro/saguaro_side",
+    "east": "naturananianjinxiu:block/saguaro/saguaro_side",
+    "west": "naturananianjinxiu:block/saguaro/saguaro_side",
+    "particle": "naturananianjinxiu:block/saguaro/saguaro_side"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "B",
+    "B"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:darkwood_planks"
+    },
+    "B": {
+      "item": "naturananianjinxiu:darkwood_stick"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:darkwood_shovel"
+  }
+}

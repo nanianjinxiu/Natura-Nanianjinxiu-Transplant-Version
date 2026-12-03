@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "naturananianjinxiu:wild_barley",
+    "naturananianjinxiu:wild_cotton"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:nether_fences",
+  "pattern": [
+    "BAB",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:fusewood_stick"
+    },
+    "B": {
+      "item": "naturananianjinxiu:fusewood_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:fusewood_fence",
+    "count": 2
+  }
+}

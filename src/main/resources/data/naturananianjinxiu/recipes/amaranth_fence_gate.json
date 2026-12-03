@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_fence_gates",
+  "pattern": [
+    "ABA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:rods/wooden"
+    },
+    "B": {
+      "item": "naturananianjinxiu:amaranth_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:amaranth_fence_gate",
+    "count": 1
+  }
+}

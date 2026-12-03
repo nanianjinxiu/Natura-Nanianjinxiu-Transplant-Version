@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:nether_fences",
+  "pattern": [
+    "BAB",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:ghostwood_stick"
+    },
+    "B": {
+      "item": "naturananianjinxiu:ghostwood_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:ghostwood_fence",
+    "count": 2
+  }
+}

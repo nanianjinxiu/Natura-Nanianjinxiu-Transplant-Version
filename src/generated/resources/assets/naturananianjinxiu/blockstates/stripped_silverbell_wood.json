@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "naturananianjinxiu:block/stripped_silverbell_wood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "naturananianjinxiu:block/stripped_silverbell_wood"
+    },
+    "axis=z": {
+      "model": "naturananianjinxiu:block/stripped_silverbell_wood_horizontal",
+      "x": 90
+    }
+  }
+}

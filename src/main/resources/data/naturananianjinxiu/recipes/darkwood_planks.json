@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:nether_planks",
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "tag": "naturananianjinxiu:darkwood_logs"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:darkwood_planks",
+    "count": 4
+  }
+}

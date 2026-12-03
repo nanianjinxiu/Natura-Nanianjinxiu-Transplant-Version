@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:wood",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "naturananianjinxiu:sakura_log"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:sakura_wood",
+    "count": 3
+  }
+}

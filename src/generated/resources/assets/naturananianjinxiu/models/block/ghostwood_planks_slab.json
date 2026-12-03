@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/ghostwood_planks",
+    "side": "naturananianjinxiu:block/ghostwood_planks",
+    "top": "naturananianjinxiu:block/ghostwood_planks"
+  }
+}

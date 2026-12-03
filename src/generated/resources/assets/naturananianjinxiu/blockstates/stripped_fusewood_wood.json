@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "naturananianjinxiu:block/stripped_fusewood_wood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "naturananianjinxiu:block/stripped_fusewood_wood"
+    },
+    "axis=z": {
+      "model": "naturananianjinxiu:block/stripped_fusewood_wood_horizontal",
+      "x": 90
+    }
+  }
+}

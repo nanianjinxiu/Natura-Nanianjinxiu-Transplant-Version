@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "naturananianjinxiu:nether_sticks",
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:fusewood_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:fusewood_stick",
+    "count": 4
+  }
+}

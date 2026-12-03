@@ -1,0 +1,10 @@
+{
+  "type": "naturananianjinxiu:natura_cloud",
+  "config": {
+    "kind": "white",
+    "rarity": 10,
+    "min_y": 192,
+    "height_range": 48,
+    "attempts": 1
+  }
+}

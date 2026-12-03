@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:ash_cloud",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "ash_cloud"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:overworld_slabs",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:sakura_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:sakura_planks_slab",
+    "count": 6
+  }
+}

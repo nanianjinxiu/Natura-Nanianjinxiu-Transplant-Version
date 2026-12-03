@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#forge:is_swamp",
+  "features": [
+    "naturananianjinxiu:blackberry_swamp_bush"
+  ],
+  "step": "vegetal_decoration"
+}

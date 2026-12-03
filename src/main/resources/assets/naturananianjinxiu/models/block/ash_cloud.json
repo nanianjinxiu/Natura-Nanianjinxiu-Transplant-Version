@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "all": "naturananianjinxiu:block/clouds/ash_cloud"
+  },
+  "render_type": "minecraft:translucent",
+  "parent": "minecraft:block/cube_all"
+}

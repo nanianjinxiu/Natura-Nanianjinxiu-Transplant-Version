@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "shape=north_south": {
+      "model": "naturananianjinxiu:block/blaze_rail_normal_rail_flat"
+    },
+    "shape=east_west": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_normal_rail_flat"
+    },
+    "shape=ascending_east": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_normal_rail_raised_ne"
+    },
+    "shape=ascending_west": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_normal_rail_raised_sw"
+    },
+    "shape=ascending_north": {
+      "model": "naturananianjinxiu:block/blaze_rail_normal_rail_raised_ne"
+    },
+    "shape=ascending_south": {
+      "model": "naturananianjinxiu:block/blaze_rail_normal_rail_raised_sw"
+    },
+    "shape=south_east": {
+      "model": "naturananianjinxiu:block/blaze_rail_normal_turned_rail_curved"
+    },
+    "shape=south_west": {
+      "y": 90,
+      "model": "naturananianjinxiu:block/blaze_rail_normal_turned_rail_curved"
+    },
+    "shape=north_west": {
+      "y": 180,
+      "model": "naturananianjinxiu:block/blaze_rail_normal_turned_rail_curved"
+    },
+    "shape=north_east": {
+      "y": 270,
+      "model": "naturananianjinxiu:block/blaze_rail_normal_turned_rail_curved"
+    }
+  }
+}

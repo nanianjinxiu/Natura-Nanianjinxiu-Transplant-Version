@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "naturananianjinxiu:maple_leaves",
+    "naturananianjinxiu:silverbell_leaves",
+    "naturananianjinxiu:amaranth_leaves",
+    "naturananianjinxiu:tiger_leaves",
+    "naturananianjinxiu:willow_leaves",
+    "naturananianjinxiu:eucalyptus_leaves",
+    "naturananianjinxiu:hopseed_leaves",
+    "naturananianjinxiu:sakura_leaves",
+    "naturananianjinxiu:redwood_leaves",
+    "naturananianjinxiu:ghostwood_leaves",
+    "naturananianjinxiu:bloodwood_leaves",
+    "naturananianjinxiu:fusewood_leaves",
+    "naturananianjinxiu:darkwood_leaves",
+    "naturananianjinxiu:darkwood_flowering_leaves",
+    "naturananianjinxiu:darkwood_fruit_leaves",
+    "#minecraft:leaves"
+  ]
+}

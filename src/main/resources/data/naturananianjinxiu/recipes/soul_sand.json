@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "naturananianjinxiu:heat_sand"
+    },
+    {
+      "item": "naturananianjinxiu:tainted_soil"
+    }
+  ],
+  "result": {
+    "item": "minecraft:soul_sand"
+  },
+  "category": "misc"
+}

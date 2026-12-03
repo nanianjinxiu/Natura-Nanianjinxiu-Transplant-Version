@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "tag": "forge:bowls"
+    },
+    [
+      {
+        "tag": "forge:crops/raspberry"
+      },
+      {
+        "tag": "forge:crops/blueberry"
+      },
+      {
+        "tag": "forge:crops/blackberry"
+      }
+    ],
+    [
+      {
+        "tag": "forge:crops/blueberry"
+      },
+      {
+        "tag": "forge:crops/blackberry"
+      },
+      {
+        "tag": "forge:crops/maloberry"
+      }
+    ],
+    [
+      {
+        "tag": "forge:crops/blackberry"
+      },
+      {
+        "tag": "forge:crops/maloberry"
+      },
+      {
+        "tag": "forge:crops/strawberry"
+      }
+    ],
+    [
+      {
+        "tag": "forge:crops/maloberry"
+      },
+      {
+        "tag": "forge:crops/strawberry"
+      },
+      {
+        "tag": "forge:crops/cranberry"
+      }
+    ]
+  ],
+  "result": {
+    "item": "naturananianjinxiu:berry_medley",
+    "count": 2
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "feature": "naturananianjinxiu:maple_tree",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "overworld"
+    },
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 10
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

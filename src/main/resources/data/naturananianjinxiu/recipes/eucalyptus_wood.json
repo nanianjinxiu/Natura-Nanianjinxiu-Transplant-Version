@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:wood",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "naturananianjinxiu:eucalyptus_log"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:eucalyptus_wood",
+    "count": 3
+  }
+}

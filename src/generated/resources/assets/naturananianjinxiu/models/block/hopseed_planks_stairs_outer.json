@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/hopseed_planks",
+    "side": "naturananianjinxiu:block/hopseed_planks",
+    "top": "naturananianjinxiu:block/hopseed_planks"
+  }
+}

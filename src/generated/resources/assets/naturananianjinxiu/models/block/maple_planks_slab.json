@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/maple_planks",
+    "side": "naturananianjinxiu:block/maple_planks",
+    "top": "naturananianjinxiu:block/maple_planks"
+  }
+}

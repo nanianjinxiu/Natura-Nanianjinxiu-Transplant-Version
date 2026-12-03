@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "naturananianjinxiu:block/amaranth_log_top",
+    "side": "naturananianjinxiu:block/amaranth_log"
+  }
+}

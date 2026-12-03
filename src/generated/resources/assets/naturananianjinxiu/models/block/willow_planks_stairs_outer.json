@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/willow_planks",
+    "side": "naturananianjinxiu:block/willow_planks",
+    "top": "naturananianjinxiu:block/willow_planks"
+  }
+}

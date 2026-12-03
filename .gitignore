@@ -1,0 +1,48 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+run-data
+mcmodsrepo
+
+# Generated resource cache (keep the generated assets and data)
+/src/generated/resources/.cache/
+
+# Local data generators (keep their generated resources in Git)
+/src/main/java/top/nanianjinxiu/naturananianjinxiu/datagen/
+/src/main/java/top/nanianjinxiu/naturananianjinxiu/event/LocalDataEvents.java
+
+# Machine-local configuration
+/local.properties
+/.env
+/.env.*
+!/.env.example
+
+# Local assistant instructions and session data
+AGENTS.md
+/.codex/
+
+# JVM crash reports
+hs_err_pid*.log
+replay_pid*.log
+
+# Files from Forge MDK
+forge*changelog.txt

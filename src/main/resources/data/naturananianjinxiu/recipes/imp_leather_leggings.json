@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "A A",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:imp_leather"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:imp_armor_leggings",
+    "nbt": "{Enchantments:[{id:\"minecraft:projectile_protection\",lvl:1s},{id:\"minecraft:fire_protection\",lvl:1s}]}"
+  },
+  "category": "equipment"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "A",
+    "B"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:bloodwood_planks"
+    },
+    "B": {
+      "item": "naturananianjinxiu:bloodwood_stick"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:bloodwood_sword"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:stingberry_bush",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "nether"
+    }
+  ]
+}

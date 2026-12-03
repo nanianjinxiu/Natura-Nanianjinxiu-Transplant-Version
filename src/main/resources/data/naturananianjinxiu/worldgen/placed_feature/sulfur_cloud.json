@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:sulfur_cloud",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "sulfur_cloud"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#naturananianjinxiu:tree_hills",
+  "features": [
+    "naturananianjinxiu:eucalyptus_hills_tree"
+  ],
+  "step": "vegetal_decoration"
+}

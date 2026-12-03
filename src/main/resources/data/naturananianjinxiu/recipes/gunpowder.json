@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:dusts/sulfur"
+    }
+  },
+  "result": {
+    "item": "minecraft:gunpowder"
+  },
+  "category": "misc"
+}

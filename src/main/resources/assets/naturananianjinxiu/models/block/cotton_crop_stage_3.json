@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/crop",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "crop": "naturananianjinxiu:block/crops/cotton_stage_3"
+  }
+}

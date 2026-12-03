@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:fusewood_planks"
+    },
+    "B": {
+      "item": "naturananianjinxiu:fusewood_stick"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:fusewood_pickaxe"
+  }
+}

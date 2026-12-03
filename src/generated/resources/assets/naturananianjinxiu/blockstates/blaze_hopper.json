@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "naturananianjinxiu:block/blaze_hopper"
+    },
+    "facing=east": {
+      "model": "naturananianjinxiu:block/blaze_hopper_side",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "naturananianjinxiu:block/blaze_hopper_side"
+    },
+    "facing=south": {
+      "model": "naturananianjinxiu:block/blaze_hopper_side",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "naturananianjinxiu:block/blaze_hopper_side",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "texture": "minecraft:block/netherrack"
+  },
+  "parent": "minecraft:block/button"
+}

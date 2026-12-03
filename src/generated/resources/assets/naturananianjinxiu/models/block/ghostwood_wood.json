@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "naturananianjinxiu:block/ghostwood_log",
+    "side": "naturananianjinxiu:block/ghostwood_log"
+  }
+}

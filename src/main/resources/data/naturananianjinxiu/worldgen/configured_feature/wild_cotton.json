@@ -1,0 +1,16 @@
+{
+  "type": "naturananianjinxiu:plant_patch",
+  "config": {
+    "state": {
+      "Name": "naturananianjinxiu:cotton_crop",
+      "Properties": {
+        "age": "4"
+      }
+    },
+    "rarity": 12,
+    "min_y": 64,
+    "height_range": 128,
+    "attempts": 128,
+    "crop": true
+  }
+}

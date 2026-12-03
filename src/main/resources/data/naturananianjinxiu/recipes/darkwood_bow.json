@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AB ",
+    "A B",
+    "AB "
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:flame_string"
+    },
+    "B": {
+      "item": "naturananianjinxiu:darkwood_stick"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:darkwood_bow"
+  }
+}

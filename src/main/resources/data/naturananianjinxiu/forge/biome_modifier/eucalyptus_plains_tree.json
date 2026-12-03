@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#forge:is_plains",
+  "features": [
+    "naturananianjinxiu:eucalyptus_plains_tree"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/silverbell_planks",
+    "side": "naturananianjinxiu:block/silverbell_planks",
+    "top": "naturananianjinxiu:block/silverbell_planks"
+  }
+}

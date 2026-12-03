@@ -1,0 +1,13 @@
+{
+  "type": "naturananianjinxiu:plant_patch",
+  "config": {
+    "state": {
+      "Name": "naturananianjinxiu:bluebells_flower"
+    },
+    "rarity": 12,
+    "min_y": 64,
+    "height_range": 128,
+    "attempts": 40,
+    "vertical_spread": 8
+  }
+}

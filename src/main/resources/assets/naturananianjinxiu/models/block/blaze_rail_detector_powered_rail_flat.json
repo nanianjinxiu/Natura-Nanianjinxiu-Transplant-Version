@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "rail": "naturananianjinxiu:block/rail/blaze_rail_detector_powered"
+  },
+  "parent": "minecraft:block/rail_flat",
+  "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_trap_doors",
+  "pattern": [
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:eucalyptus_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:eucalyptus_trapdoor",
+    "count": 2
+  }
+}

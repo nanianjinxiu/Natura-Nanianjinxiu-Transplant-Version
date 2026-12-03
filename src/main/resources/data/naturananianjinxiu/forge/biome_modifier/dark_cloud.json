@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": [
+    "naturananianjinxiu:dark_cloud"
+  ],
+  "step": "top_layer_modification"
+}

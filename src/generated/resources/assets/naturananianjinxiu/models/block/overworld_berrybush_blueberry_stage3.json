@@ -1,0 +1,7 @@
+{
+  "parent": "naturananianjinxiu:block/natura_bush_large",
+  "textures": {
+    "all": "naturananianjinxiu:block/berrybush/overworld/blueberry_ripe",
+    "particle": "naturananianjinxiu:block/berrybush/overworld/blueberry_ripe"
+  }
+}

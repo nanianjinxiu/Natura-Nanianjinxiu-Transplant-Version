@@ -1,0 +1,8 @@
+# Disable autocrlf on generated files, they always generate with LF
+# Add any extra files or paths here to make git stop saying they
+# are changed when only line endings change.
+src/generated/**/*.json text eol=lf
+
+# Keep wrapper scripts usable on both Unix and Windows.
+gradlew text eol=lf
+gradlew.bat text eol=crlf

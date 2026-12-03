@@ -1,0 +1,12 @@
+{
+  "type": "naturananianjinxiu:plant_patch",
+  "config": {
+    "state": {
+      "Name": "naturananianjinxiu:nether_glowshroom_green"
+    },
+    "rarity": 7,
+    "min_y": 0,
+    "height_range": 128,
+    "attempts": 64
+  }
+}

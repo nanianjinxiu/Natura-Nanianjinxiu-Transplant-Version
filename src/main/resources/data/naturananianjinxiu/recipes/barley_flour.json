@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:crops/barley"
+    }
+  ],
+  "result": {
+    "item": "naturananianjinxiu:barley_flour"
+  },
+  "category": "misc"
+}

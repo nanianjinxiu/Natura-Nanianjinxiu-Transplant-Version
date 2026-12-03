@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_doors",
+  "pattern": [
+    "AA",
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:eucalyptus_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:eucalyptus_door",
+    "count": 3
+  }
+}

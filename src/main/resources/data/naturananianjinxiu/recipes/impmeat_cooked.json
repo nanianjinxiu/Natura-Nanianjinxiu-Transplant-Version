@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "naturananianjinxiu:impmeat_raw"
+  },
+  "result": "naturananianjinxiu:impmeat_cooked",
+  "experience": 0.2,
+  "cookingtime": 200
+}

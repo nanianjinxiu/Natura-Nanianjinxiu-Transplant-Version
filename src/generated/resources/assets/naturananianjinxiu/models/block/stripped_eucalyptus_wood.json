@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "naturananianjinxiu:block/stripped_eucalyptus_log",
+    "side": "naturananianjinxiu:block/stripped_eucalyptus_log"
+  }
+}

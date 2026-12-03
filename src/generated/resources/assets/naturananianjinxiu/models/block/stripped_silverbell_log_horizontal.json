@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "naturananianjinxiu:block/stripped_silverbell_log_top",
+    "side": "naturananianjinxiu:block/stripped_silverbell_log"
+  }
+}

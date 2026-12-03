@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "naturananianjinxiu:block/rail/blaze_rail_golden"
+  },
+  "parent": "minecraft:item/generated"
+}

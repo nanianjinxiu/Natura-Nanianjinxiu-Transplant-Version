@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:imp_leather"
+    }
+  },
+  "result": {
+    "item": "minecraft:leather"
+  },
+  "category": "misc"
+}

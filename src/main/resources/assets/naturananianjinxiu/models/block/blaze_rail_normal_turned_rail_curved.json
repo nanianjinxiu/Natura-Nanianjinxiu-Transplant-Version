@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "rail": "naturananianjinxiu:block/rail/blaze_rail_normal_turned"
+  },
+  "parent": "minecraft:block/rail_curved",
+  "render_type": "minecraft:cutout"
+}

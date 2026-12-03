@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "BAB",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:ghostwood_stick"
+    },
+    "B": {
+      "item": "naturananianjinxiu:ghostwood_leaves"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:ghostwood_fletching"
+  }
+}

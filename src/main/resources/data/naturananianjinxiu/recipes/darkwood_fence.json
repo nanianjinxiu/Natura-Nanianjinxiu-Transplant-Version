@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:nether_fences",
+  "pattern": [
+    "BAB",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:darkwood_stick"
+    },
+    "B": {
+      "item": "naturananianjinxiu:darkwood_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:darkwood_fence",
+    "count": 2
+  }
+}

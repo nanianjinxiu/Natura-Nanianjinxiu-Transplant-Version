@@ -1,0 +1,9 @@
+{
+  "feature": "naturananianjinxiu:dark_cloud",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "dark_cloud"
+    }
+  ]
+}

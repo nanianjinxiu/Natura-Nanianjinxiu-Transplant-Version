@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "naturananianjinxiu:block/sakura_planks",
+    "side": "naturananianjinxiu:block/sakura_planks",
+    "top": "naturananianjinxiu:block/sakura_planks"
+  }
+}

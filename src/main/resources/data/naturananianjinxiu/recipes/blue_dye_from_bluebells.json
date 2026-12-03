@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "naturananianjinxiu:bluebells_flower"
+    }
+  ],
+  "result": {
+    "item": "minecraft:blue_dye"
+  }
+}

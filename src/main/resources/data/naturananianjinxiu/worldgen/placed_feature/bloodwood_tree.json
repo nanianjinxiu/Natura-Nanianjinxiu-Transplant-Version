@@ -1,0 +1,25 @@
+{
+  "feature": "naturananianjinxiu:bloodwood_tree_natural",
+  "placement": [
+    {
+      "type": "naturananianjinxiu:dimension_filter",
+      "group": "nether"
+    },
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 14
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": 72
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

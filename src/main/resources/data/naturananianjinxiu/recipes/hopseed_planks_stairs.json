@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "naturananianjinxiu:overworld_stairs",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturananianjinxiu:hopseed_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:hopseed_planks_stairs",
+    "count": 4
+  }
+}

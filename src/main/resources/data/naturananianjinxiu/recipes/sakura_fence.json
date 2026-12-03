@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "naturananianjinxiu:overworld_fences",
+  "pattern": [
+    "BAB",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:rods/wooden"
+    },
+    "B": {
+      "item": "naturananianjinxiu:sakura_planks"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:sakura_fence",
+    "count": 2
+  }
+}

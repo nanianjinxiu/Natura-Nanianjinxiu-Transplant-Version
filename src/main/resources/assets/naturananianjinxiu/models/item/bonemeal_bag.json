@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "naturananianjinxiu:item/bonemeal_bag"
+  },
+  "parent": "minecraft:item/generated"
+}

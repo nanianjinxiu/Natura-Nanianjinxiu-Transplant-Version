@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:netherrack"
+    }
+  },
+  "result": {
+    "item": "naturananianjinxiu:nether_pressure_plate"
+  }
+}
